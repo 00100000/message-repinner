@@ -1,0 +1,23 @@
+{
+  "name": "message-repinner",
+  "version": "0.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/00100000/message-repinner.git"
+  },
+  "author": "00100000",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/00100000/message-repinner/issues"
+  },
+  "homepage": "https://github.com/00100000/message-repinner#readme",
+  "dependencies": {
+    "discord.js-selfbot-v13": "^2.6.7",
+    "dotenv-flow": "^3.2.0"
+  }
+}
