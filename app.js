@@ -10,7 +10,7 @@ client.once("ready", () => {
 	console.log(`logged in as ${client.user.tag} in ${client.guilds.cache.size} server(s).`);
 	client.user.setPresence({ status: "invisible" });
 
-	setInterval(() => {repin()}, 5000);
+	repin();
 });
 
 async function repin() {
